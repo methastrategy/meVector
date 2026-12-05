@@ -13,7 +13,7 @@ export const APP_METADATA = {
   tagline: 'Precision Bézier Vector Illustration & SVG Studio',
   category: 'CREATIVE',
   version: '1.0.0',
-  status: 'production',
+  status: 'preview',
   inspiredBy: 'Adobe Illustrator / VectorCraft (storytold/vectorcraft)',
   supportedExtensions: [".svg",".ai",".eps"],
   privacyInvariant: '100% In-Device RAM Privacy (Zero-Cloud Upload)'
@@ -27,62 +27,75 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
   const shell = new StudioShell({
     appId: 'mevector',
     appName: 'meVector',
-    appTag: 'VectorCraft Pro',
+    appTag: 'Preview',
+    showUpdateBtn: false,
+    autoSteamStartup: false,
     version: '1.0.0',
     documentTitle: 'meVector Studio — Precision Bézier Vector Illustration & SVG Studio',
     theme: 'luxury-dark',
     menu: [
     {
         "id": "file",
+        "disabled": true,
         "label": "File",
         "items": [
             {
                 "id": "new",
+                "disabled": true,
                 "label": "New Artboard",
                 "shortcut": "Ctrl+N"
             },
             {
                 "id": "open",
+                "disabled": true,
                 "label": "Open Vector...",
                 "shortcut": "Ctrl+O"
             },
             {
                 "id": "save",
+                "disabled": true,
                 "label": "Save SVG",
                 "shortcut": "Ctrl+S"
             },
             {
                 "id": "export",
+                "disabled": true,
                 "label": "Export as Clean SVG / PDF"
             }
         ]
     },
     {
         "id": "edit",
+        "disabled": true,
         "label": "Edit",
         "items": [
             {
                 "id": "undo",
+                "disabled": true,
                 "label": "Undo",
                 "shortcut": "Ctrl+Z"
             },
             {
                 "id": "redo",
+                "disabled": true,
                 "label": "Redo",
                 "shortcut": "Ctrl+Y"
             },
             {
                 "id": "cut",
+                "disabled": true,
                 "label": "Cut",
                 "shortcut": "Ctrl+X"
             },
             {
                 "id": "copy",
+                "disabled": true,
                 "label": "Copy",
                 "shortcut": "Ctrl+C"
             },
             {
                 "id": "paste",
+                "disabled": true,
                 "label": "Paste",
                 "shortcut": "Ctrl+V"
             }
@@ -90,57 +103,69 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
     },
     {
         "id": "object",
+        "disabled": true,
         "label": "Object",
         "items": [
             {
                 "id": "group",
+                "disabled": true,
                 "label": "Group Selection",
                 "shortcut": "Ctrl+G"
             },
             {
                 "id": "ungroup",
+                "disabled": true,
                 "label": "Ungroup",
                 "shortcut": "Ctrl+Shift+G"
             },
             {
                 "id": "lock",
+                "disabled": true,
                 "label": "Lock Layer"
             }
         ]
     },
     {
         "id": "path",
+        "disabled": true,
         "label": "Path",
         "items": [
             {
                 "id": "unite",
+                "disabled": true,
                 "label": "Boolean: Unite (Union)"
             },
             {
                 "id": "subtract",
+                "disabled": true,
                 "label": "Boolean: Subtract (Difference)"
             },
             {
                 "id": "intersect",
+                "disabled": true,
                 "label": "Boolean: Intersect"
             },
             {
                 "id": "simplify",
+                "disabled": true,
                 "label": "Simplify Path Nodes"
             }
         ]
     },
     {
         "id": "help",
+        "disabled": true,
         "label": "Help",
         "items": [
             {
                 "id": "check-updates",
+                "disabled": true,
                 "label": "Check for Updates...",
                 "badge": "NEW"
             },
             {
                 "id": "about",
+                "disabled": true,
                 "label": "About meVector Studio"
             }
         ]
@@ -153,15 +178,18 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
         "tools": [
             {
                 "id": "tool-select",
+                "disabled": true,
                 "label": "Select (V)",
                 "active": true
             },
             {
                 "id": "tool-pen",
+                "disabled": true,
                 "label": "Pen Tool (P)"
             },
             {
                 "id": "tool-node",
+                "disabled": true,
                 "label": "Node Edit (A)"
             },
             {
@@ -170,14 +198,17 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
             },
             {
                 "id": "tool-rect",
+                "disabled": true,
                 "label": "Rectangle (R)"
             },
             {
                 "id": "tool-circle",
+                "disabled": true,
                 "label": "Ellipse (O)"
             },
             {
                 "id": "tool-text",
+                "disabled": true,
                 "label": "Text (T)"
             },
             {
@@ -186,10 +217,12 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
             },
             {
                 "id": "tool-unite",
+                "disabled": true,
                 "label": "Unite"
             },
             {
                 "id": "tool-cut",
+                "disabled": true,
                 "label": "Subtract"
             },
             {
@@ -198,6 +231,7 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
             },
             {
                 "id": "tool-export",
+                "disabled": true,
                 "label": "Export SVG"
             }
         ]
@@ -236,16 +270,6 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
         "content": "1920 x 1080 px · Scale: 100%"
     }
 ]
-    },
-    update: {
-      currentVersion: '1.0.0',
-      latestVersion: '1.0.0',
-      releaseDate: '2026-11-23',
-      changelog: [
-        'Initialized with centralized @mecraft/studio-shell standard',
-        '3-Pane professional desktop cockpit layout',
-        '100% In-Device RAM Privacy verification'
-      ]
     }
   });
 
