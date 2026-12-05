@@ -36,7 +36,6 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
     menu: [
     {
         "id": "file",
-        "disabled": true,
         "label": "File",
         "items": [
             {
@@ -66,7 +65,6 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
     },
     {
         "id": "edit",
-        "disabled": true,
         "label": "Edit",
         "items": [
             {
@@ -103,7 +101,6 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
     },
     {
         "id": "object",
-        "disabled": true,
         "label": "Object",
         "items": [
             {
@@ -127,7 +124,6 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
     },
     {
         "id": "path",
-        "disabled": true,
         "label": "Path",
         "items": [
             {
@@ -154,7 +150,6 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
     },
     {
         "id": "help",
-        "disabled": true,
         "label": "Help",
         "items": [
             {
