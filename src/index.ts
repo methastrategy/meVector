@@ -1,7 +1,7 @@
 /**
  * @file meVector (mevector)
  * meVector Studio — Precision Bézier Vector Illustration & SVG Studio
- * Part of meApp Creative & Document Suite
+ * Part of meApps Creative & Document Suite
  */
 
 import { StudioShell } from '@mecraft/studio-shell';
